@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zy | Murals and custom painting in Iloilo City</title>
+<meta name="description" content="Hand-painted murals, vehicles, product art and canvases for businesses in Iloilo City, Philippines. See the work and get in touch with Zy.">
+<meta name="theme-color" content="#f6c414">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zy | Murals and custom painting in Iloilo City">
+<meta property="og:description" content="Hand-painted murals, vehicles, product art and canvases for local businesses.">
+<meta property="og:image" content="https://suprema-zy.vercel.app/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23f6c414'/><path d='M8 7h16v5L15 20h9v5H8v-5l9-8H8z' fill='%23170f1c'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#f6c414;--ink:#170f1c;--pink:#c92a8c;--paper:#fff;--pad:max(clamp(1.1rem,4vw,4rem),(100vw - 1400px)/2)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 Archivo,system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+h1,h2{font-family:"Dela Gothic One",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.3rem,6.4vw,5.5rem);max-width:14ch}
+h2{font-size:clamp(1.8rem,4vw,3.25rem)}
+p{margin:0;max-width:58ch}
+section{padding:clamp(3.5rem,8vw,7rem) var(--pad)}
+
+header{background:var(--yellow)}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem;align-items:center;padding:1rem var(--pad)}
+nav a{text-decoration:none;font-weight:600;padding:.6rem 0}
+nav a:hover{text-decoration:underline}
+nav .name{font:400 1.6rem/1 "Dela Gothic One",Impact,sans-serif;margin-right:auto}
+.hero{display:grid;gap:1.5rem 3rem;align-items:end;padding:clamp(1.5rem,4vw,3.5rem) var(--pad) clamp(2rem,4vw,3rem)}
+.hero p{font-size:1.2rem;max-width:36ch}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.85rem 1.4rem;border:2px solid var(--ink);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.btn.solid{background:var(--ink);color:#fff}
+.btn:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.hero-wall{width:100%;height:clamp(230px,44vw,640px);object-fit:cover;object-position:35% 55%}
+@media(min-width:900px){.hero{grid-template-columns:1fr auto}}
+
+.services{display:grid;gap:2rem 4rem}
+.services dl{margin:0}
+.services dl div{padding:1.25rem 0;border-top:2px solid var(--ink)}
+.services dt{font:400 1.25rem/1.2 "Dela Gothic One",Impact,sans-serif;margin-bottom:.35rem}
+.services dd{margin:0;max-width:58ch}
+@media(min-width:900px){.services{grid-template-columns:2fr 3fr}}
+
+.intro{display:grid;gap:.75rem;margin-bottom:2rem}
+/* Rows fill the width while each piece keeps its own proportions, set by --r (width / height). */
+.wall{display:flex;flex-wrap:wrap;gap:1.5rem 1rem;margin:0;padding:0;list-style:none}
+.wall li{flex:var(--r) 1 calc(var(--r)*240px);max-width:calc(var(--r)*500px)}
+.wall a{display:block;overflow:hidden}
+.wall img{width:100%;transition:transform .35s}
+.wall a:hover img{transform:scale(1.025)}
+.wall p{margin-top:.5rem;font-size:1rem;line-height:1.4}
+.wall b{font-weight:600}
+@media(max-width:600px){.wall li{flex-basis:100%;max-width:none}}
+
+.dark{background:var(--ink);color:#fff}
+.about{display:grid;gap:2rem 4rem;align-items:center}
+.about div{display:grid;gap:1.1rem}
+@media(min-width:900px){.about{grid-template-columns:1fr 1fr}}
+
+.contact{background:var(--yellow);display:grid;gap:2.5rem 4rem;align-items:center}
+.contact>div{display:grid;gap:1.1rem}
+.contact .actions{margin-top:.4rem}
+.qr{margin:0;width:210px;font-weight:600;line-height:1.4}
+.qr img{width:210px;height:210px;margin-bottom:.6rem}
+@media(min-width:900px){.contact{grid-template-columns:1fr auto}}
+
+dialog{border:0;padding:0;background:none;color:#fff;max-width:96vw;max-height:96vh}
+dialog::backdrop{background:rgb(23 15 28/.94)}
+dialog img{max-width:94vw;max-height:80vh;object-fit:contain;margin:auto}
+dialog p{padding:.75rem 0;margin:auto;text-align:center}
+dialog button{display:block;margin:0 auto;padding:.6rem 1.4rem;background:var(--yellow);color:var(--ink);border:0;font:600 1rem Archivo,sans-serif;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wall img{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main">
+    <a class="name" href="#top">Zy</a>
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="hero">
+    <h1>Your wall could be doing more.</h1>
+    <div>
+      <p>I’m Zy. I paint murals, vehicles, product art and canvases for businesses in Iloilo City.</p>
+      <div class="actions">
+        <a class="btn solid" href="#contact">Get a quote</a>
+        <a class="btn" href="#work">See the work</a>
+      </div>
+    </div>
+  </div>
+  <img class="hero-wall" src="img/birds.webp" width="2000" height="885" fetchpriority="high" alt="Commissioned mural of three round pink and red birds running through bamboo on a yellow wall, signed @_suprema.zy">
+</header>
+
+<main>
+<section id="services" class="services">
+  <h2>What I can paint for you</h2>
+  <dl>
+    <div><dt>Walls and storefronts</dt><dd>Characters, lettering or a full scene for your café, shop, resort or office, inside or out.</dd></div>
+    <div><dt>Events</dt><dd>Large painted panels and backdrops people will want to stand in front of.</dd></div>
+    <div><dt>Vehicles</dt><dd>One-off custom paint, like the Black Widow Lancer below.</dd></div>
+    <div><dt>Products and branding</dt><dd>Hand-drawn logos, labels and illustrations for things you sell.</dd></div>
+    <div><dt>Canvas and ink</dt><dd>Original pieces for your space, made to order or from the gallery.</dd></div>
+  </dl>
+</section>
+
+<section id="work">
+  <div class="intro"><h2>Commissioned</h2><p>Made for clients. Select any piece to see it larger.</p></div>
+  <ul class="wall">
+    <li style="--r:1.333"><a href="img/flavor-junkie.webp"><img loading="lazy" src="img/flavor-junkie.webp" width="1500" height="1125" alt="Blue cartoon character with yellow eyes and a long pink tongue, spray-painted on a white wall"></a><p><b>Flavor Junkie</b>, wall mural</p></li>
+    <li style="--r:1.778"><a href="img/intensity.webp"><img loading="lazy" src="img/intensity.webp" width="1440" height="810" alt="Wide painted panel of four hip-hop characters in red and blue, one of them a DJ"></a><p><b>Intensity</b>, event panel</p></li>
+    <li style="--r:1.333"><a href="img/black-widow.webp"><img loading="lazy" src="img/black-widow.webp" width="1440" height="1080" alt="Orange and black Lancer with a spider along its side and webs over the hood"></a><p><b>Black Widow</b>, custom-painted Lancer</p></li>
+    <li style="--r:1.333"><a href="img/bob-marley.webp"><img loading="lazy" src="img/bob-marley.webp" width="720" height="540" alt="Black and white portrait of Bob Marley surrounded by bright tropical leaves"></a><p><b>Bob Marley</b>, wall mural</p></li>
+    <li style="--r:1"><a href="img/sejuk.webp"><img loading="lazy" src="img/sejuk.webp" width="1440" height="1440" alt="Product artwork with dripping Sejuk lettering, two bottles and fruit"></a><p><b>Sejuk</b>, product artwork and lettering</p></li>
+    <li style="--r:.75"><a href="img/kalinga.webp"><img loading="lazy" src="img/kalinga.webp" width="1125" height="1500" alt="Exploded ink drawing of a traditional Kalinga house with handwritten labels"></a><p><b>Kalinga House</b>, ink illustration</p></li>
+  </ul>
+</section>
+
+<section class="dark">
+  <div class="intro"><h2>Murals and lettering</h2><p>Personal walls, where the style comes from.</p></div>
+  <ul class="wall">
+    <li style="--r:1.333"><a href="img/fleev-2026.webp"><img loading="lazy" src="img/fleev-2026.webp" width="1500" height="1125" alt="Graffiti lettering blended from orange to purple and turquoise with a bright blue outline"></a><p><b>Colour blend</b>, 2026</p></li>
+    <li style="--r:1.333"><a href="img/philippine-deep.webp"><img loading="lazy" src="img/philippine-deep.webp" width="1500" height="1125" alt="Fleev lettering in yellow, green and magenta with a halo, on a concrete wall among palms"></a><p><b>Philippine Deep</b>, 2026</p></li>
+    <li style="--r:1.374"><a href="img/fox.webp"><img loading="lazy" src="img/fox.webp" width="720" height="524" alt="Large red fox head with a silver eye against yellow-green swirls"></a><p><b>Fox</b></p></li>
+    <li style="--r:1.333"><a href="img/fleev-2025.webp"><img loading="lazy" src="img/fleev-2025.webp" width="1500" height="1125" alt="Orange and white Fleev lettering in a courtyard with two dogs in front"></a><p><b>Courtyard</b>, 2025</p></li>
+    <li style="--r:1.333"><a href="img/crew-wall.webp"><img loading="lazy" src="img/crew-wall.webp" width="1500" height="1125" alt="Long two-level wall covered in characters and lettering, being painted at night"></a><p><b>Night session</b>, 2026, painted with other artists</p></li>
+  </ul>
+</section>
+
+<section>
+  <div class="intro"><h2>Gallery</h2><p>Canvas and ink, including exhibited pieces. Some have sold. If you want one for your space, ask me what’s still available.</p></div>
+  <ul class="wall">
+    <li style="--r:.75"><a href="img/mama-mo-legit.webp"><img loading="lazy" src="img/mama-mo-legit.webp" width="1125" height="1500" alt="Framed canvas reading Mama Mo Legit in thick black letters over dense red handwriting"></a><p><b>Mama Mo Legit</b></p></li>
+    <li style="--r:.75"><a href="img/kafka.webp"><img loading="lazy" src="img/kafka.webp" width="1125" height="1500" alt="Framed red painting of a cockroach carrying a briefcase, reading Kafka warned me about you"></a><p><b>Kafka Warned Me About You</b></p></li>
+    <li style="--r:.75"><a href="img/bloom.webp"><img loading="lazy" src="img/bloom.webp" width="1125" height="1500" alt="Framed flower shape in flat pink, green, blue and yellow"></a><p><b>Flower</b></p></li>
+    <li style="--r:1"><a href="img/two-halves.webp"><img loading="lazy" src="img/two-halves.webp" width="1200" height="1200" alt="Portrait split in two: greyscale with piano keys on the left, bright colour on the right"></a><p><b>Split portrait</b></p></li>
+    <li style="--r:.8"><a href="img/libre-kanta.webp"><img loading="lazy" src="img/libre-kanta.webp" width="1080" height="1350" alt="Ink drawing of a crowned hedgehog with its mouth open, titled Libre Kanta in red"></a><p><b>Libre Kanta</b></p></li>
+    <li style="--r:1.333"><a href="img/ink.webp"><img loading="lazy" src="img/ink.webp" width="1440" height="1080" alt="Large sheet filled edge to edge with interlocking black ink characters"></a><p><b>Ink study</b></p></li>
+    <li style="--r:1.333"><a href="img/line-weights.webp"><img loading="lazy" src="img/line-weights.webp" width="1440" height="1080" alt="Hill of orange and magenta striped shapes with fine blue trees behind"></a><p><b>Line Weights</b></p></li>
+    <li style="--r:1.333"><a href="img/exhibit.webp"><img loading="lazy" src="img/exhibit.webp" width="1500" height="1125" alt="White exhibition wall hung with framed works, prints and painted objects, Mama Mo Legit at the centre"></a><p><b>On show</b>, group wall, 2026</p></li>
+  </ul>
+</section>
+
+<section class="dark about">
+  <img loading="lazy" src="img/painting-2016.webp" width="960" height="540" alt="An artist seen from behind, spray-painting purple and orange lettering on a brick wall">
+  <div>
+    <h2>I go by many names, but you can call me Zy</h2>
+    <p>You’ll see Fleev on the walls and a small boxed Z on the canvases. I paint on concrete, cars, canvas and paper.</p>
+    <p>Affiliations: Bureau, Tight Kids Grind, Spaced and Sobeit.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div>
+    <h2>Tell me what you want painted</h2>
+    <p>Send a photo of the wall or object, its rough size, where it is, and any ideas you have. I’ll reply with questions and a quote.</p>
+    <div class="actions">
+      <a class="btn solid" href="mailto:epidome777e@gmail.com?subject=Painting%20enquiry&amp;body=What%20I%20want%20painted%3A%0ARough%20size%3A%0ALocation%3A%0AWhen%20I%20need%20it%3A%0A">epidome777e@gmail.com</a>
+      <a class="btn" href="https://www.instagram.com/_suprema.zy/">Instagram @_suprema.zy</a>
+    </div>
+  </div>
+  <figure class="qr">
+    <img loading="lazy" src="img/qr.svg" width="210" height="210" alt="QR code that opens this website">
+    <figcaption>Know someone with a blank wall? Let them scan this.</figcaption>
+  </figure>
+</section>
+</main>
+
+<dialog aria-label="Artwork, larger view"><img alt=""><p></p><button type="button" autofocus>Close</button></dialog>
+<script>
+// Without JavaScript the links still open the full image.
+const box = document.querySelector('dialog'), [pic, cap] = box.children;
+document.querySelectorAll('.wall a').forEach(a => a.addEventListener('click', e => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  pic.src = a.href;
+  pic.alt = a.firstElementChild.alt;
+  cap.textContent = a.nextElementSibling.textContent;
+  box.showModal();
+}));
+box.addEventListener('click', e => { if (e.target !== pic && e.target !== cap) box.close(); });
+</script>
+</body>
+</html>
