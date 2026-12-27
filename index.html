@@ -13,7 +13,7 @@
 <link rel="icon" href="img/z.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <style>
 /* The look comes from Zy's Bureau x LIAB flyer: label-maker strips, photocopied paper, red Z stamp. */
 :root{--tape:#1a1718;--red:#a5121e;--pad:3vw;--gap:2.4vw}
@@ -53,7 +53,20 @@ h1 .t+.t{margin-top:.4rem}
 .say{font-size:clamp(1.2rem,1.75vw,1.65rem);line-height:1.42;max-width:31em}
 .say a{color:var(--red);text-underline-offset:.18em}
 
-.room{display:flex;padding:6vw var(--pad) 3.2vw;scroll-margin-top:0}
+/* Section names are bare red lettering, so they never read as a caption. */
+.room{margin:9vw var(--pad) 3.5vw;padding-top:1.4vw;border-top:.7rem solid var(--red);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem 2rem}
+.room h2,.buy h2{font:700 clamp(2.6rem,8.8vw,9.5rem)/1 Oswald,Impact,sans-serif;letter-spacing:-.015em;text-transform:uppercase}
+.room h2{color:var(--red)}
+.room p{font-size:clamp(1.1rem,1.6vw,1.5rem)}
+
+.buy{display:grid;grid-template-columns:7fr 5fr;gap:2rem 5vw;align-items:center;margin-top:9vw;padding:5vw var(--pad);background:var(--red);color:#fff}
+.buy h2{font-size:clamp(2.9rem,8vw,8.5rem);text-wrap:balance}
+.buy p{font-size:clamp(1.15rem,1.6vw,1.5rem);line-height:1.45;max-width:30em;margin:1.4rem 0 1.8rem}
+.buy .t{margin-bottom:.7rem;padding-block:.65em .6em}
+.buy .t:hover{background:#fff;color:var(--red);text-shadow:none}
+.buy :focus-visible{outline-color:#fff}
+.buy figure{display:grid;grid-template-columns:1fr 1fr;gap:1.6vw;align-items:start}
+.buy figure img+img{margin-top:4vw}
 
 .about{padding-top:9vw;padding-bottom:7vw;align-items:center}
 .about .t+.t{margin-top:.35rem}
@@ -84,7 +97,11 @@ dialog button{border:0;margin:.9rem auto 0;cursor:pointer;padding:.7em 1em .65em
   .t{letter-spacing:.09em}
   .hang .cap .t{font-size:.82rem}
   .hang .cap .t+.t{margin-left:.6rem}
-  .room{padding-top:4.5rem;padding-bottom:1.6rem}
+  .room{margin-top:5rem;margin-bottom:1.6rem;padding-top:.8rem}
+  .room h2{font-size:11.5vw}
+  .buy{grid-template-columns:1fr;margin-top:5rem;padding-block:3rem}
+  .buy h2{font-size:17vw}
+  .buy .mid{font-size:1.05rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -112,7 +129,7 @@ dialog button{border:0;margin:.9rem auto 0;cursor:pointer;padding:.7em 1em .65em
   <p class="say" style="--c:7/12;--y:7vw">I paint for shops, cafés, events and anyone with a surface to spare. If you have a wall, a car, a product or an empty frame, <a href="#contact">show me</a>.</p>
 </div>
 
-<div class="room"><h2 class="t mid" style="--t:-1deg">Commissions</h2></div>
+<div class="room"><h2>Commissions</h2><p>Made for clients</p></div>
 <ul class="hang">
   <li style="--c:1/8"><a href="img/intensity.webp"><img src="img/intensity.webp" width="1440" height="810" alt="Wide painted panel of four hip-hop characters in red and blue, one of them a DJ"></a><div class="cap" style="--t:-1.2deg"><span class="t">Intensity</span><span class="t">Event panel</span></div></li>
   <li style="--c:8/13;--y:5vw"><a href="img/black-widow.webp"><img loading="lazy" src="img/black-widow.webp" width="1440" height="1080" alt="Orange and black Lancer with a spider along its side and webs over the hood"></a><div class="cap" style="--t:1.4deg;--x:3rem"><span class="t">Black Widow</span><span class="t">Lancer</span></div></li>
@@ -122,7 +139,7 @@ dialog button{border:0;margin:.9rem auto 0;cursor:pointer;padding:.7em 1em .65em
   <li style="--c:7/11;--y:-2vw;--m:7/13"><a href="img/kalinga.webp"><img loading="lazy" src="img/kalinga.webp" width="1125" height="1500" alt="Exploded ink drawing of a traditional Kalinga house with handwritten labels"></a><div class="cap" style="--t:1deg"><span class="t">Kalinga House</span><span class="t">Ink</span></div></li>
 </ul>
 
-<div class="room"><h2 class="t mid" style="--t:.8deg">Walls</h2></div>
+<div class="room"><h2>Walls</h2><p>Pieces, jams and events</p></div>
 <ul class="hang">
   <li style="--c:1/9;--w:1/3"><a href="img/philippine-deep.webp"><img loading="lazy" src="img/philippine-deep.webp" width="1500" height="1125" alt="Fleev lettering in yellow, green and magenta with a halo, on a concrete wall among palms"></a><div class="cap" style="--t:-1deg;--x:2rem"><span class="t">Philippine Deep</span><span class="t">2026</span></div></li>
   <li style="--c:9/13;--w:1;--y:4vw"><a href="img/fox.webp"><img loading="lazy" src="img/fox.webp" width="720" height="524" alt="Large red fox head with a silver eye against yellow-green swirls"></a><div class="cap" style="--t:1.5deg"><span class="t">G-side, 2016</span></div></li>
@@ -131,7 +148,7 @@ dialog button{border:0;margin:.9rem auto 0;cursor:pointer;padding:.7em 1em .65em
   <li style="--c:6/13"><a href="img/crew-wall.webp"><img loading="lazy" src="img/crew-wall.webp" width="1500" height="1125" alt="Long two-level wall covered in characters and lettering, being painted at night"></a><div class="cap" style="--t:-.8deg;--x:3rem"><span class="t">Piece for Blackbook 2</span><span class="t">Oct 2026, with other artists</span></div></li>
 </ul>
 
-<div class="room"><h2 class="t mid" style="--t:-.9deg">Canvas and paper</h2></div>
+<div class="room"><h2>Canvas and paper</h2><p>Originals and prints</p></div>
 <ul class="hang">
   <li style="--c:1/5;--m:1/7"><a href="img/kafka.webp"><img loading="lazy" src="img/kafka.webp" width="1125" height="1500" alt="Framed red painting of a cockroach carrying a briefcase, reading Kafka warned me about you"></a><div class="cap" style="--t:1.2deg"><span class="t">Kafka Warned Me About You</span><span class="t">Available</span></div></li>
   <li style="--c:5/8;--y:6vw;--m:7/13;--n:2.5rem"><a href="img/bloom.webp"><img loading="lazy" src="img/bloom.webp" width="1125" height="1500" alt="Framed flower shape in flat pink, green, blue and yellow"></a><div class="cap" style="--t:-1.4deg"><span class="t">Multi-dimensional Space-Travel</span><span class="t sold">Sold</span></div></li>
@@ -140,8 +157,17 @@ dialog button{border:0;margin:.9rem auto 0;cursor:pointer;padding:.7em 1em .65em
   <li style="--c:7/12;--y:-3vw"><a href="img/libre-kanta.webp"><img loading="lazy" src="img/libre-kanta.webp" width="1080" height="1350" alt="Ink drawing of a crowned hedgehog with its mouth open, titled Libre Kanta in red"></a><div class="cap" style="--t:-1.1deg"><span class="t">Libre Kanta</span><span class="t">Ink, prints available</span></div></li>
   <li style="--c:2/6;--y:-8vw"><a href="img/line-weights.webp"><img loading="lazy" src="img/line-weights.webp" width="1440" height="1080" alt="Hill of orange and magenta striped shapes with fine blue trees behind"></a><div class="cap" style="--t:1.3deg"><span class="t">Line Weights</span></div></li>
   <li style="--c:6/13"><a href="img/exhibit.webp"><img loading="lazy" src="img/exhibit.webp" width="1500" height="1125" alt="White exhibition wall hung with framed works, prints and painted objects, Mama Mo Legit at the centre"></a><div class="cap" style="--t:-.7deg;--x:3rem"><span class="t">SNB Group Exhibit, Sept 2026</span><span class="t">On display at The Homegrowns</span></div></li>
-  <li style="--c:1/6;--y:-6vw"><p class="say">Want an original or a print? <a href="#contact">Ask me</a>.</p></li>
 </ul>
+
+<section class="buy" aria-labelledby="buy">
+  <div>
+    <h2 id="buy">Take one home</h2>
+    <p>Two originals are still up for grabs: Mama Mo Legit and Kafka Warned Me About You. Libre Kanta, the crab and the cocoon come as prints.</p>
+    <a class="t mid" style="--t:-1deg" href="mailto:epidome777e@gmail.com?subject=I%20want%20an%20original&amp;body=Which%20piece%3A%0AWhere%20it%20would%20go%3A%0A">Claim an original</a>
+    <a class="t mid" style="--t:.8deg" href="mailto:epidome777e@gmail.com?subject=I%20want%20a%20print&amp;body=Which%20piece%3A%0ASize%3A%0AHow%20many%3A%0A">Order a print</a>
+  </div>
+  <figure><img loading="lazy" src="img/mama-mo-legit.webp" width="1125" height="1500" alt="Mama Mo Legit"><img loading="lazy" src="img/kafka.webp" width="1125" height="1500" alt="Kafka Warned Me About You"></figure>
+</section>
 
 <div class="hang about" id="about">
   <img style="--c:1/8" loading="lazy" src="img/painting-2016.webp" width="960" height="540" alt="Zy seen from behind, spray-painting purple and orange lettering on a brick wall">
